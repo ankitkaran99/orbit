@@ -2,7 +2,7 @@
 // session, on top of the existing orbit_test.dart suite. Each group
 // documents which fix it's guarding against regressing.
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:orbit_state/orbit.dart';
 

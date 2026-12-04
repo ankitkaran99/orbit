@@ -544,6 +544,7 @@ abstract class OrbitStore extends ChangeNotifier {
         ));
       }
     }
+
     other.addListener(listener);
     _watchDisposers.add(() => other.removeListener(listener));
   }
